@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 60" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1e3a5f"/>
+      <stop offset="100%" style="stop-color:#2c5282"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="60" rx="8" fill="url(#bg)"/>
+  <text x="20" y="38" fill="white" font-family="system-ui,sans-serif" font-size="18" font-weight="600">HR Portal</text>
+  <circle cx="320" cy="30" r="8" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="350" cy="30" r="6" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="375" cy="30" r="4" fill="rgba(255,255,255,0.15)"/>
+</svg>

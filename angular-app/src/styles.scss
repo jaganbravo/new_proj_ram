@@ -1,0 +1,92 @@
+/* You can add global styles to this file, and also import other style files */
+@import 'primeicons/primeicons.css';
+
+:root {
+  --hr-primary: #1e3a5f;
+  --hr-menu-header: #1e3a5f;
+  --hr-accent: #2e7d32;
+  --hr-bg: #ffffff;
+  --hr-card-bg: #ffffff;
+}
+
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--hr-bg);
+  color: #1e3a5f;
+}
+
+/* Content area with shadow */
+.content {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  padding: 24px;
+  background: #ffffff;
+}
+
+/* Page headers - dark blue */
+h1 {
+  color: var(--hr-primary);
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+/* Buttons - green theme */
+::ng-deep .p-button.p-button-primary {
+  background: #2e7d32 !important;
+  border-color: #2e7d32 !important;
+}
+
+::ng-deep .p-button.p-button-primary:hover {
+  background: #1b5e20 !important;
+  border-color: #1b5e20 !important;
+}
+
+::ng-deep .p-button.p-button-outlined {
+  color: #2e7d32 !important;
+  border-color: #2e7d32 !important;
+}
+
+::ng-deep .p-button.p-button-outlined:hover {
+  background: rgba(46, 125, 50, 0.1) !important;
+  color: #1b5e20 !important;
+  border-color: #1b5e20 !important;
+}
+
+::ng-deep .p-button.p-button-text:not(.p-button-danger) {
+  color: #2e7d32 !important;
+}
+
+::ng-deep .p-button.p-button-text:not(.p-button-danger):hover {
+  background: rgba(46, 125, 50, 0.1) !important;
+  color: #1b5e20 !important;
+}
+
+/* Table rounded borders */
+body .p-datatable.rounded-table {
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+body .p-datatable.rounded-table .p-datatable-table-container,
+body .p-datatable.rounded-table .p-datatable-wrapper {
+  border-radius: 10px !important;
+  overflow: hidden !important;
+}
+
+body .p-datatable.rounded-table .p-datatable-table {
+  border-radius: 10px !important;
+}
+
+/* Table header - same as menu (dark blue) */
+body .p-datatable thead tr th,
+body .p-datatable .p-datatable-thead tr th,
+body table thead tr th {
+  background: var(--hr-menu-header) !important;
+  background-color: var(--hr-menu-header) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
